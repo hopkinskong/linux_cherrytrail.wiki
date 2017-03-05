@@ -46,4 +46,5 @@ It may/may not work for your device, test at your own risk.
 | USB OTG:                        | ?                         |
 | USB OTG: USB2.0                 | ?                         |
 
-Note: Touchscreen driver (gsl1680-acpi requires device specific firmware, please refer to [this](https://github.com/onitake/gsl-firmware/blob/master/README.md) to obtain the firmware from existing Android/Windows driver)
+Note: Touchscreen driver (gsl1680-acpi) requires device specific firmware.
+Please refer to [this](https://github.com/onitake/gsl-firmware/blob/master/README.md) to obtain the firmware from existing Android/Windows driver
